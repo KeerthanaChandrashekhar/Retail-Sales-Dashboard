@@ -1,0 +1,6 @@
+{
+  "name": "Retail Sales Dashboard Project Builder",
+  "description": "An interactive step-by-step project guide, SQL sandbox, and resume tailor to build a polished Retail Sales Performance Dashboard portfolio project using SQL, Excel, and Power BI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
